@@ -1,1 +1,1 @@
-[יומן ניהול הפרויקט](https://trello.com/b/mV9vSam8/-)
+[יומן ניהול הפרויקט](https://trello.com/b/mV9vSam8)
